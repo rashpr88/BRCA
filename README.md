@@ -2,7 +2,6 @@
 
 **A parsimonious positive-unlabelled learning framework for breast-cancer-related gene prioritisation**, integrating ProtT5-XL protein language model embeddings, PPI network propagation (random walk with restart), and TCGA-BRCA somatic mutation frequency.
 
-This repository accompanies the manuscript *"A parsimonious positive-unlabelled framework reveals a network topology ceiling in breast cancer gene prioritization"*.
 
 ---
 
